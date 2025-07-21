@@ -6,4 +6,4 @@
 
 ### これは H3 タグです
 ［こちらのリンクから遊べます］
-（https://github.com/Yoshineko12/asessment/asessment.html）
+（https://github.com.Yoshineko12/asessment/asessment.html）
